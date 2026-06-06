@@ -1,0 +1,6 @@
+{
+  "name": "Medication Safety Calculator",
+  "description": "Interactive dosage tools, weight-based calculations, IV infusion rate checking, gravity drip rates, and unit conversions to support clinical decision-making.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Color definitions from Professional Polish palette */
+  --color-navy: #1E293B;      /* slate-800 */
+  --color-teal: #2563EB;      /* blue-600 - primary logo & CTA */
+  --color-mint: #3B82F6;      /* blue-500 */
+  --color-sky: #EFF6FF;       /* blue-50 */
+  --color-off: #F8FAFC;       /* slate-50 background */
+  --color-slate: #64748B;     /* slate-500 */
+  --color-med-border: #E2E8F0; /* slate-200 */
+  --color-med-red: #DC2626;    /* red-600 */
+  --color-med-amber: #D97706;  /* amber-600 */
+  --color-med-green: #059669;  /* emerald-600 */
+}
+
+body {
+  background-color: var(--color-off);
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+}
+
